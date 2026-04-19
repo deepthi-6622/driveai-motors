@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f9;
+}
+
+/* Header */
+h1 {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  color: white;
+  padding: 20px;
+  margin: 0;
+}
+
+/* Sections */
+section {
+  padding: 40px;
+}
+
+/* Cards */
+#models div {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 15px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+#models div:hover {
+  transform: scale(1.03);
+}
+
+/* Chat Box */
+div[style*="fixed"] {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Button */
+button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #084298;
+}
